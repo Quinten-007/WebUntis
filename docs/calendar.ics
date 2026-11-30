@@ -3993,9 +3993,9 @@ LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
-DTSTART;TZID=Europe/Brussels:20270217T090000
-DTEND;TZID=Europe/Brussels:20270217T100000
-UID:2952005-20270217-900@webuntis-sync
+DTSTART;TZID=Europe/Brussels:20270217T100000
+DTEND;TZID=Europe/Brussels:20270217T110000
+UID:3386687-20270217-1000@webuntis-sync
 DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ervolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toe
  gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1
@@ -4004,21 +4004,6 @@ DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ektronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor To
  egepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 
  2b\n--------------------\nℹ️ Theorie
-LOCATION:02.01.ELL (87) Aula
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blue team security
-DTSTART;TZID=Europe/Brussels:20270217T100000
-DTEND;TZID=Europe/Brussels:20270217T110000
-UID:2949227-20270217-1000@webuntis-sync
-DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
- rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
- epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
-  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
- ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
- ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
- gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
- b\n--------------------\nℹ️ Theorie
 LOCATION:02.01.ELL (87) Aula
 END:VEVENT
 BEGIN:VEVENT
@@ -4511,6 +4496,21 @@ DESCRIPTION:Schraepen / Serneels\n1ste jaar Bachelor IT & Cyber Security a
  te Informatica & Elektronica-ICT: Software daggroep 1b\n------------------
  --\nℹ️ Labo - Minor Start-Up
 LOCATION:03.03.ELL (49) Leslokaal\, 03.05.ELL (49) Leslokaal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blue team security
+DTSTART;TZID=Europe/Brussels:20270223T160000
+DTEND;TZID=Europe/Brussels:20270223T170000
+UID:3386667-20270223-1600@webuntis-sync
+DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
+ rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
+ epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
+  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
+ ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
+ ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
+ gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
+ b\n--------------------\nℹ️ Theorie
+LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -5065,9 +5065,9 @@ LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
-DTSTART;TZID=Europe/Brussels:20270303T090000
-DTEND;TZID=Europe/Brussels:20270303T100000
-UID:2952011-20270303-900@webuntis-sync
+DTSTART;TZID=Europe/Brussels:20270303T100000
+DTEND;TZID=Europe/Brussels:20270303T110000
+UID:3386690-20270303-1000@webuntis-sync
 DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ervolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toe
  gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1
@@ -5076,21 +5076,6 @@ DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ektronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor To
  egepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 
  2b\n--------------------\nℹ️ Theorie
-LOCATION:02.01.ELL (87) Aula
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blue team security
-DTSTART;TZID=Europe/Brussels:20270303T100000
-DTEND;TZID=Europe/Brussels:20270303T110000
-UID:2949230-20270303-1000@webuntis-sync
-DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
- rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
- epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
-  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
- ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
- ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
- gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
- b\n--------------------\nℹ️ Theorie
 LOCATION:02.01.ELL (87) Aula
 END:VEVENT
 BEGIN:VEVENT
@@ -5583,6 +5568,21 @@ DESCRIPTION:Schraepen / Serneels\n1ste jaar Bachelor IT & Cyber Security a
  te Informatica & Elektronica-ICT: Software daggroep 1b\n------------------
  --\nℹ️ Labo - Minor Start-Up
 LOCATION:03.03.ELL (49) Leslokaal\, 03.05.ELL (49) Leslokaal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blue team security
+DTSTART;TZID=Europe/Brussels:20270309T160000
+DTEND;TZID=Europe/Brussels:20270309T170000
+UID:3386670-20270309-1600@webuntis-sync
+DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
+ rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
+ epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
+  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
+ ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
+ ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
+ gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
+ b\n--------------------\nℹ️ Theorie
+LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -6137,9 +6137,9 @@ LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
-DTSTART;TZID=Europe/Brussels:20270317T090000
-DTEND;TZID=Europe/Brussels:20270317T100000
-UID:2952017-20270317-900@webuntis-sync
+DTSTART;TZID=Europe/Brussels:20270317T100000
+DTEND;TZID=Europe/Brussels:20270317T110000
+UID:3386693-20270317-1000@webuntis-sync
 DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ervolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toe
  gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1
@@ -6148,21 +6148,6 @@ DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
  ektronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor To
  egepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 
  2b\n--------------------\nℹ️ Theorie
-LOCATION:02.01.ELL (87) Aula
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Blue team security
-DTSTART;TZID=Europe/Brussels:20270317T100000
-DTEND;TZID=Europe/Brussels:20270317T110000
-UID:2949233-20270317-1000@webuntis-sync
-DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
- rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
- epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
-  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
- ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
- ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
- gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
- b\n--------------------\nℹ️ Theorie
 LOCATION:02.01.ELL (87) Aula
 END:VEVENT
 BEGIN:VEVENT
@@ -6655,6 +6640,21 @@ DESCRIPTION:Schraepen / Serneels\n1ste jaar Bachelor IT & Cyber Security a
  te Informatica & Elektronica-ICT: Software daggroep 1b\n------------------
  --\nℹ️ Labo - Minor Start-Up
 LOCATION:03.03.ELL (49) Leslokaal\, 03.05.ELL (49) Leslokaal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blue team security
+DTSTART;TZID=Europe/Brussels:20270323T160000
+DTEND;TZID=Europe/Brussels:20270323T170000
+UID:3386673-20270323-1600@webuntis-sync
+DESCRIPTION:Manderyck\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
+ rvolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toeg
+ epaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a
+  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secur
+ ity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Ele
+ ktronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toe
+ gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
+ b\n--------------------\nℹ️ Theorie
+LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
