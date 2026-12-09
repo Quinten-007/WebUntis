@@ -4,40 +4,6 @@ PRODID:-//WebUntis Sync//webuntis-sync//EN
 X-WR-CALNAME:WebUntis Timetable
 X-WR-TIMEZONE:Europe/Brussels
 BEGIN:VEVENT
-SUMMARY:Network Security
-DTSTART;TZID=Europe/Brussels:20261009T090000
-DTEND;TZID=Europe/Brussels:20261009T110000
-UID:2818395-20261009-900@webuntis-sync
-DESCRIPTION:Manderyck\n2de jaar Bachelor Toegepaste Informatica & Elektron
- ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
- te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
- ------------------\nℹ️ Labo
-LOCATION:01.05.ELL (32) Cyber security
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Enterprise networking
-DTSTART;TZID=Europe/Brussels:20261009T110000
-DTEND;TZID=Europe/Brussels:20261009T130000
-UID:2815239-20261009-1100@webuntis-sync
-DESCRIPTION:Waeyaert\n2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
- -----------------\nℹ️ Labo
-LOCATION:01.03.ELL (30) Labo Netwerken
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Security Project Analysis
-DTSTART;TZID=Europe/Brussels:20261009T140000
-DTEND;TZID=Europe/Brussels:20261009T160000
-UID:3119919-20261009-1400@webuntis-sync
-DESCRIPTION:Waeyaert\n2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 1b / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2a / 2d
- e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security a
- nd Cloud daggroep 2b\n--------------------\nℹ️ Groepsleren
-LOCATION:01.01.ELL (45) Projectlokaal CSC en SNB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Web Frameworks
 DTSTART;TZID=Europe/Brussels:20261012T110000
 DTEND;TZID=Europe/Brussels:20261012T130000
@@ -3052,21 +3018,21 @@ SUMMARY:DevOps
 DTSTART;TZID=Europe/Brussels:20270112T090000
 DTEND;TZID=Europe/Brussels:20270112T120000
 UID:3403052-20270112-900@webuntis-sync
-DESCRIPTION:Mariën / Nys / Van Acker / Van Battel\n1ste jaar Bachelor IT 
- & Cyber Security and Cloud vervolgtraject na GRAD Systeem en netwerkbeheer
-  dag / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Artific
- al Intelligence daggroep 1 / 2de jaar Bachelor Toegepaste Informatica & El
- ektronica-ICT: Business daggroep 1 uitdovend / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a / 2d
- e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security a
- nd Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Elektron
- ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
- te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b / 2
- de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Software daggro
- ep 1a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Softwa
- re daggroep 1b / Bachelor IT en Artificial Intelligence verkort programma 
- na Elektronica-ICT dag\n--------------------\nℹ️ Digitaal examen vaard
- igheid: 3u
+DESCRIPTION:Mariën / Nys / Van Battel / Vanhulle\n1ste jaar Bachelor IT &
+  Cyber Security and Cloud vervolgtraject na GRAD Systeem en netwerkbeheer 
+ dag / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Artifica
+ l Intelligence daggroep 1 / 2de jaar Bachelor Toegepaste Informatica & Ele
+ ktronica-ICT: Business daggroep 1 uitdovend / 2de jaar Bachelor Toegepaste
+  Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a / 2de
+  jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security an
+ d Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Elektroni
+ ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
+ e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b / 2d
+ e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Software daggroe
+ p 1a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Softwar
+ e daggroep 1b / Bachelor IT en Artificial Intelligence verkort programma n
+ a Elektronica-ICT dag\n--------------------\nℹ️ Digitaal examen vaardi
+ gheid: 3u
 LOCATION:02.03.ELL (129) Aula\, 02.05.ELL (129) Aula
 END:VEVENT
 BEGIN:VEVENT
