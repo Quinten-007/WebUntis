@@ -4,76 +4,6 @@ PRODID:-//WebUntis Sync//webuntis-sync//EN
 X-WR-CALNAME:WebUntis Timetable
 X-WR-TIMEZONE:Europe/Brussels
 BEGIN:VEVENT
-SUMMARY:Ideation for Maker
-DTSTART;TZID=Europe/Brussels:20261015T100000
-DTEND;TZID=Europe/Brussels:20261015T120000
-UID:2815569-20261015-1000@webuntis-sync
-DESCRIPTION:Hendrickx\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
- rvolgtraject na GRAD Systeem en netwerkbeheer dag / 1ste jaar Bachelor IT 
- & Internet of Things vervolgtraject na GRAD Internet of Things dag / 1ste 
- jaar Bachelor IT & Software vervolgtraject na GRAD Programmeren dag / 2de 
- jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Artifical Intellig
- ence daggroep 1 / 2de jaar Bachelor Toegepaste Informatica & Elektronica-I
- CT: Business daggroep 1 uitdovend / 2de jaar Bachelor Toegepaste Informati
- ca & Elektronica-ICT: Cyber Security and Cloud daggroep 1a / 2de jaar Bach
- elor Toegepaste Informatica & Elektronica-ICT: Cyber Security and Cloud da
- ggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cy
- ber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Informat
- ica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b / 2de jaar Bac
- helor Toegepaste Informatica & Elektronica-ICT: Immersive Technologies dag
- groep 1 / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Inte
- rnet of Things daggroep 1 / 2de jaar Bachelor Toegepaste Informatica & Ele
- ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
- ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
- Minor Maker: labo
-LOCATION:01.10/12.ELL (14) Makerspace 2D\, 01.11.ELL (30) Makerspace 3D\, 
- 01.13/01.14.ELL (62) Projectlokaal DVG & GDM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:DevOps
-DTSTART;TZID=Europe/Brussels:20261015T120000
-DTEND;TZID=Europe/Brussels:20261015T130000
-UID:2813745-20261015-1200@webuntis-sync
-DESCRIPTION:Nys\n1ste jaar Bachelor IT & Cyber Security and Cloud vervolgt
- raject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toegepaste
-  Informatica & Elektronica-ICT: Artifical Intelligence daggroep 1 / 2de ja
- ar Bachelor Toegepaste Informatica & Elektronica-ICT: Business daggroep 1 
- uitdovend / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cy
- ber Security and Cloud daggroep 1a / 2de jaar Bachelor Toegepaste Informat
- ica & Elektronica-ICT: Cyber Security and Cloud daggroep 1b / 2de jaar Bac
- helor Toegepaste Informatica & Elektronica-ICT: Cyber Security and Cloud d
- aggroep 2a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: C
- yber Security and Cloud daggroep 2b / 2de jaar Bachelor Toegepaste Informa
- tica & Elektronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Software daggroep 1b / Bachelor IT en Art
- ificial Intelligence verkort programma na Elektronica-ICT dag\n-----------
- ---------\nℹ️ Theorie
-LOCATION:01.08_1.ELL (144) Auditorium 1\, 01.08_2.ELL (125) Auditorium 2\,
-  01.08_3.ELL (144) Auditorium 3
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Project methodology
-DTSTART;TZID=Europe/Brussels:20261015T140000
-DTEND;TZID=Europe/Brussels:20261015T160000
-UID:2820054-20261015-1400@webuntis-sync
-DESCRIPTION:Van Eyken\n2de jaar Bachelor Toegepaste Informatica & Elektron
- ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
- te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
- ------------------\nℹ️ Labo Communicatie
-LOCATION:03.015.NOO (42) leslokaal
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cloud Computing
-DTSTART;TZID=Europe/Brussels:20261015T160000
-DTEND;TZID=Europe/Brussels:20261015T180000
-UID:2811874-20261015-1600@webuntis-sync
-DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
- -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Enterprise networking
 DTSTART;TZID=Europe/Brussels:20261016T110000
 DTEND;TZID=Europe/Brussels:20261016T130000
@@ -239,7 +169,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -281,7 +211,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -377,7 +307,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Enterprise networking
@@ -411,7 +341,7 @@ DESCRIPTION:Similon\n2de jaar Bachelor Toegepaste Informatica & Elektronic
  a-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste
   Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n----
  ----------------\nℹ️ Labo
-LOCATION:03.04.ELL (50) Leslokaal
+LOCATION:03.04.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DevOps
@@ -422,7 +352,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:-01.019.NOO (40) leslokaal
+LOCATION:-01.019.NOO (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud Computing
@@ -534,7 +464,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -576,7 +506,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -672,7 +602,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Enterprise networking
@@ -840,7 +770,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -882,7 +812,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation for Maker
@@ -941,7 +871,7 @@ DESCRIPTION:Van Eyken\n2de jaar Bachelor Toegepaste Informatica & Elektron
  ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
  te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
  ------------------\nℹ️ Labo Project Methodology
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud Computing
@@ -952,7 +882,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Enterprise networking
@@ -1042,7 +972,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:03.02.ELL (52) Leslokaal
+LOCATION:03.02.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1084,7 +1014,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:03.02.ELL (52) Leslokaal
+LOCATION:03.02.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1109,7 +1039,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -1126,7 +1056,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:03.02.ELL (52) Leslokaal
+LOCATION:03.02.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1151,7 +1081,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1162,7 +1092,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:01.110.NOO (48) leslokaal
+LOCATION:NOO.01.110 (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1258,7 +1188,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Network Security
@@ -1451,7 +1381,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -1493,7 +1423,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1504,7 +1434,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.04.ELL (50) Leslokaal
+LOCATION:03.04.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1588,7 +1518,7 @@ DESCRIPTION:Van Eyken\n2de jaar Bachelor Toegepaste Informatica & Elektron
  ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
  te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
  ------------------\nℹ️ Labo Project Methodology
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud Computing
@@ -1599,7 +1529,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Network Security
@@ -1700,7 +1630,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:04.007.NOO (38) crealokaal (beeldlokaal/PO)
+LOCATION:04.007.NOO (35) crealokaal (beeldlokaal/PO)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1742,7 +1672,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:04.007.NOO (38) crealokaal (beeldlokaal/PO)
+LOCATION:04.007.NOO (35) crealokaal (beeldlokaal/PO)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1767,7 +1697,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -1784,7 +1714,7 @@ DESCRIPTION:Verlinden\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
   Informatica & Elektronica-ICT: Immersive Technologies daggroep 1 / 2de ja
  ar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Things d
  aggroep 1
-LOCATION:04.007.NOO (38) crealokaal (beeldlokaal/PO)
+LOCATION:04.007.NOO (35) crealokaal (beeldlokaal/PO)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ideation
@@ -1809,7 +1739,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1820,7 +1750,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:01.110.NOO (48) leslokaal
+LOCATION:NOO.01.110 (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -1927,7 +1857,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Network Security
@@ -2120,7 +2050,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -2162,7 +2092,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2173,7 +2103,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.04.ELL (50) Leslokaal
+LOCATION:03.04.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2269,7 +2199,7 @@ DESCRIPTION:Van Eyken\n2de jaar Bachelor Toegepaste Informatica & Elektron
  ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
  te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
  ------------------\nℹ️ Labo Project Methodology
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud Computing
@@ -2280,7 +2210,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Network Security
@@ -2437,7 +2367,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
@@ -2479,7 +2409,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2490,7 +2420,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:01.110.NOO (48) leslokaal
+LOCATION:NOO.01.110 (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2575,7 +2505,7 @@ DESCRIPTION:Van Eyken\n2de jaar Bachelor Toegepaste Informatica & Elektron
  ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
  te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
  ------------------\nℹ️ Labo Project Methodology
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cloud Computing
@@ -2586,7 +2516,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Network Security
@@ -2720,7 +2650,7 @@ DESCRIPTION:Schraepen\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ktronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informat
  ica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ 
  Labo
-LOCATION:03.10.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2731,7 +2661,7 @@ DESCRIPTION:Michiels\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.04.ELL (50) Leslokaal
+LOCATION:03.04.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Python advanced
@@ -2794,7 +2724,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.08.ELL (32) Leslokaal
+LOCATION:03.08.ELL (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Security Project Analysis
@@ -2856,7 +2786,7 @@ DESCRIPTION:Van Grieken / Verlinden\n1ste jaar Bachelor IT & Cyber Securit
  ormatica & Elektronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toege
  paste Informatica & Elektronica-ICT: Software daggroep 1b\n---------------
  -----\nℹ️ Digitaal examen kennis en inzicht: 2u + 30min extra tijd
-LOCATION:03.10.ELL (48) Leslokaal\, 03.12.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal\, 03.12.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Enterprise networking
@@ -3018,7 +2948,7 @@ DESCRIPTION:Luyts / Michiels / Nys / Roelants\n2de jaar Bachelor Toegepast
  de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Internet of Thi
  ngs daggroep 1\n--------------------\nℹ️ Digitaal examen vaardigheid: 
  3u
-LOCATION:02.05.VIA (100) projectlokaal\, 02.06.A.VIA (40) Leslokaal\, 02.0
+LOCATION:02.05.VIA (100) Projectlokaal\, 02.06.A.VIA (40) Leslokaal\, 02.0
  6.B.VIA (40) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
@@ -3044,7 +2974,7 @@ DESCRIPTION:Schraepen / Similon\n1ste jaar Bachelor IT & Cyber Security an
  tica & Elektronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Software daggroep 1b\n-------------------
  -\nℹ️ Digitaal examen kennis en inzicht: 3u + 30min extra tijd
-LOCATION:03.10.ELL (48) Leslokaal\, 03.12.ELL (48) Leslokaal
+LOCATION:03.10.ELL (50) Leslokaal\, 03.12.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Inhaalexamen_dag
@@ -3654,7 +3584,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software defined data center
@@ -3665,7 +3595,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -3676,7 +3606,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -4190,7 +4120,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -4212,7 +4142,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -4223,7 +4153,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software Security
@@ -4726,7 +4656,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software defined data center
@@ -4737,7 +4667,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -4748,7 +4678,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -5262,7 +5192,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -5284,7 +5214,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -5295,7 +5225,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software Security
@@ -5798,7 +5728,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software defined data center
@@ -5809,7 +5739,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -5820,7 +5750,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -6334,7 +6264,7 @@ DESCRIPTION:Nys\n2de jaar Bachelor Toegepaste Informatica & Elektronica-IC
  T: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Inf
  ormatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--------
  ------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blue team security
@@ -6356,7 +6286,7 @@ DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
  ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
  e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
  -----------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Infrastructure as code
@@ -6367,7 +6297,7 @@ DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
  nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
  ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
  -------------------\nℹ️ Labo
-LOCATION:03.11.ELL (49) Leslokaal
+LOCATION:03.11.ELL (48) Leslokaal
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Software Security
@@ -6808,6 +6738,57 @@ DESCRIPTION:Boeynaems\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  ca-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informatica & 
  Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️ Theori
  e
+LOCATION:01.27.VIA (265) Aula
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Infrastructure as code
+DTSTART;TZID=Europe/Brussels:20270414T100000
+DTEND;TZID=Europe/Brussels:20270414T110000
+UID:3386696-20270414-1000@webuntis-sync
+DESCRIPTION:de Magtige\n1ste jaar Bachelor IT & Cyber Security and Cloud v
+ ervolgtraject na GRAD Systeem en netwerkbeheer dag / 2de jaar Bachelor Toe
+ gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1
+ a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secu
+ rity and Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & El
+ ektronica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor To
+ egepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 
+ 2b\n--------------------\nℹ️ Theorie
+LOCATION:02.01.ELL (87) Aula
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Software defined data center
+DTSTART;TZID=Europe/Brussels:20270414T110000
+DTEND;TZID=Europe/Brussels:20270414T120000
+UID:2954677-20270414-1100@webuntis-sync
+DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
+ ca-ICT: Cyber Security and Cloud daggroep 1a / 2de jaar Bachelor Toegepast
+ e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1b / 2d
+ e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security a
+ nd Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Informatica & Elektron
+ ica-ICT: Cyber Security and Cloud daggroep 2b\n--------------------\nℹ
+ ️ Theorie
+LOCATION:02.01.ELL (87) Aula
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ICT Architecture
+DTSTART;TZID=Europe/Brussels:20270414T120000
+DTEND;TZID=Europe/Brussels:20270414T130000
+UID:2951585-20270414-1200@webuntis-sync
+DESCRIPTION:Nys / Sturm\n1ste jaar Bachelor IT & Cyber Security and Cloud 
+ vervolgtraject na GRAD Systeem en netwerkbeheer dag / 1ste jaar Bachelor I
+ T & Software vervolgtraject na GRAD Programmeren dag / 2de jaar Bachelor T
+ oegepaste Informatica & Elektronica-ICT: Artifical Intelligence daggroep 1
+  / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Business da
+ ggroep 1 uitdovend / 2de jaar Bachelor Toegepaste Informatica & Elektronic
+ a-ICT: Cyber Security and Cloud daggroep 1a / 2de jaar Bachelor Toegepaste
+  Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1b / 2de
+  jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security an
+ d Cloud daggroep 2a / 2de jaar Bachelor Toegepaste Informatica & Elektroni
+ ca-ICT: Cyber Security and Cloud daggroep 2b / 2de jaar Bachelor Toegepast
+ e Informatica & Elektronica-ICT: Software daggroep 1a / 2de jaar Bachelor 
+ Toegepaste Informatica & Elektronica-ICT: Software daggroep 1b / Bachelor 
+ IT en Artificial Intelligence verkort programma na Elektronica-ICT dag\n--
+ ------------------\nℹ️ Theorie
 LOCATION:01.27.VIA (265) Aula
 END:VEVENT
 END:VCALENDAR
