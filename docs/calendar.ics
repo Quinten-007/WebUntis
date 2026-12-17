@@ -2727,23 +2727,16 @@ BEGIN:VEVENT
 SUMMARY:DevOps
 DTSTART;TZID=Europe/Brussels:20270112T090000
 DTEND;TZID=Europe/Brussels:20270112T120000
-UID:3403052-20270112-900@webuntis-sync
-DESCRIPTION:Mariën / Nys / Van Battel / Vanhulle\n1ste jaar Bachelor IT &
-  Cyber Security and Cloud vervolgtraject na GRAD Systeem en netwerkbeheer 
- dag / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Artifica
- l Intelligence daggroep 1 / 2de jaar Bachelor Toegepaste Informatica & Ele
- ktronica-ICT: Business daggroep 1 uitdovend / 2de jaar Bachelor Toegepaste
-  Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 1a / 2de
-  jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security an
- d Cloud daggroep 1b / 2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b / 2d
- e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Software daggroe
- p 1a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Softwar
- e daggroep 1b / Bachelor IT en Artificial Intelligence verkort programma n
- a Elektronica-ICT dag\n--------------------\nℹ️ Digitaal examen vaardi
- gheid: 3u
-LOCATION:02.03.ELL (129) Aula\, 02.05.ELL (129) Aula
+UID:3444113-20270112-900@webuntis-sync
+DESCRIPTION:Van Battel / Vanhulle\n2de jaar Bachelor Toegepaste Informatic
+ a & Elektronica-ICT: Business daggroep 1 uitdovend / 2de jaar Bachelor Toe
+ gepaste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2
+ a / 2de jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Secu
+ rity and Cloud daggroep 2b / 2de jaar Bachelor Toegepaste Informatica & El
+ ektronica-ICT: Software daggroep 1a / 2de jaar Bachelor Toegepaste Informa
+ tica & Elektronica-ICT: Software daggroep 1b\n--------------------\nℹ️
+  Digitaal examen vaardigheid: 3u
+LOCATION:02.05.ELL (129) Aula
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Robot dynamics
