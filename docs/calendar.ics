@@ -6834,4 +6834,15 @@ DESCRIPTION:Boeynaems\n1ste jaar Bachelor IT & Cyber Security and Cloud ve
  e
 LOCATION:-01.013.NOO (154) aula
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blue team security
+DTSTART;TZID=Europe/Brussels:20270416T110000
+DTEND;TZID=Europe/Brussels:20270416T130000
+UID:3296736-20270416-1100@webuntis-sync
+DESCRIPTION:Manderyck\n2de jaar Bachelor Toegepaste Informatica & Elektron
+ ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
+ te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
+ ------------------\nℹ️ Labo
+LOCATION:01.05.ELL (32) Cyber security
+END:VEVENT
 END:VCALENDAR
