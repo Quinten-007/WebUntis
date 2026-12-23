@@ -4,29 +4,6 @@ PRODID:-//WebUntis Sync//webuntis-sync//EN
 X-WR-CALNAME:WebUntis Timetable
 X-WR-TIMEZONE:Europe/Brussels
 BEGIN:VEVENT
-SUMMARY:Enterprise networking
-DTSTART;TZID=Europe/Brussels:20261023T110000
-DTEND;TZID=Europe/Brussels:20261023T130000
-UID:2815251-20261023-1100@webuntis-sync
-DESCRIPTION:Waeyaert\n2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
- -----------------\nℹ️ Labo
-LOCATION:01.03.ELL (30) Labo Netwerken
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Security Project Analysis
-DTSTART;TZID=Europe/Brussels:20261023T140000
-DTEND;TZID=Europe/Brussels:20261023T160000
-UID:3119931-20261023-1400@webuntis-sync
-DESCRIPTION:Waeyaert\n2de jaar Bachelor Toegepaste Informatica & Elektroni
- ca-ICT: Cyber Security and Cloud daggroep 1b / 2de jaar Bachelor Toegepast
- e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2a / 2d
- e jaar Bachelor Toegepaste Informatica & Elektronica-ICT: Cyber Security a
- nd Cloud daggroep 2b\n--------------------\nℹ️ Groepsleren
-LOCATION:01.01.ELL (45) Projectlokaal CSC en SNB
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Web Frameworks
 DTSTART;TZID=Europe/Brussels:20261026T110000
 DTEND;TZID=Europe/Brussels:20261026T130000
@@ -7042,6 +7019,39 @@ DTSTART;TZID=Europe/Brussels:20270421T160000
 DTEND;TZID=Europe/Brussels:20270421T180000
 UID:2893211-20270421-1600@webuntis-sync
 DESCRIPTION:Tillemans\n2de jaar Bachelor Toegepaste Informatica & Elektron
+ ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
+ te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
+ ------------------\nℹ️ Labo
+LOCATION:01.05.ELL (32) Cyber security
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Software defined data center
+DTSTART;TZID=Europe/Brussels:20270422T110000
+DTEND;TZID=Europe/Brussels:20270422T130000
+UID:2954623-20270422-1100@webuntis-sync
+DESCRIPTION:Horsmans\n2de jaar Bachelor Toegepaste Informatica & Elektroni
+ ca-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepast
+ e Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n---
+ -----------------\nℹ️ Labo
+LOCATION:03.11.ELL (49) Leslokaal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Infrastructure as code
+DTSTART;TZID=Europe/Brussels:20270422T140000
+DTEND;TZID=Europe/Brussels:20270422T160000
+UID:2952089-20270422-1400@webuntis-sync
+DESCRIPTION:de Magtige\n2de jaar Bachelor Toegepaste Informatica & Elektro
+ nica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepa
+ ste Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n-
+ -------------------\nℹ️ Labo
+LOCATION:03.11.ELL (49) Leslokaal
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Software Security
+DTSTART;TZID=Europe/Brussels:20270422T160000
+DTEND;TZID=Europe/Brussels:20270422T180000
+UID:2922315-20270422-1600@webuntis-sync
+DESCRIPTION:Boeynaems\n2de jaar Bachelor Toegepaste Informatica & Elektron
  ica-ICT: Cyber Security and Cloud daggroep 2a / 2de jaar Bachelor Toegepas
  te Informatica & Elektronica-ICT: Cyber Security and Cloud daggroep 2b\n--
  ------------------\nℹ️ Labo
